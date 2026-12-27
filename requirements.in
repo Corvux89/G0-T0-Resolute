@@ -1,0 +1,24 @@
+# After changing this file, update requirements.txt with:
+#   pip-compile requirements.in
+
+# Discord. Don't add "discord" or "discord.py" next to it: they use the same folder
+# as py-cord and break it.
+py-cord==2.8.1
+chat-exporter
+
+# Database. aiopg only works with SQLAlchemy 1.4
+aiopg[sa]
+SQLAlchemy<2
+psycopg2-binary
+
+# The code uses the marshmallow 3 way of loading objects
+marshmallow<4
+
+# Web server
+quart
+
+d20
+numpy
+pillow
+requests
+texttable

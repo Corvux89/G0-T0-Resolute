@@ -67,6 +67,7 @@ This replaces the website. It can be used by bot owners, by the bot's Admin role
 | **Roles**     | Admin, Staff, Lead DM, Entry, Member, Tier 2 to 6, Quest and Bots                                                                              | All of the above |
 | **Channels**  | Applications, Market, Arena board, RP board, Announcements, Staff, Help, Entrance, Exit, Activity and test channels                             | All of the above |
 | **Calendar**  | The months of the server's year and how many days each has                                                                                     | All of the above |
+| **Leveling**  | Whether a level costs CC or a Leveling Token, the name players see for the token, and the activity level that earns it                         | All of the above |
 | **Game Data** | Classes, archetypes, species, factions, activities and rewards, activity levels, arena tiers and types, level tiers and costs, CC conversion rates, market types, dashboard types and store prices | Bot owners |
 | **Finances**  | Monthly goal, amount received this month and reserve                                                                                           | Bot owners      |
 
@@ -79,6 +80,7 @@ With an empty database, the first screen lists what is still needed. In Game Dat
 1. Add the factions in `/admin-setup` > Game Data > Factions.
 2. Pick the Lead DM role in `/admin-setup` > Roles.
 3. A Lead DM uses `/factions` to set each faction's level cap. Without one, a faction goes by **Max Level** in `/guild settings`, which is also the ceiling for every faction. When a cap is set higher, the bot asks the admins in the Staff channel to raise Max Level.
+4. A Lead DM can also give renown to characters in a faction, or remove it, in `/factions` > **Renown**. **Turn Level Caps Off** makes every faction go by Max Level.
 
 A player can have one character in each faction, up to **Max Characters** in `/guild settings` in total. Players pick a character's faction in `/settings` > More Settings, and staff can do it in `/character_admin manage`, for a new character or under **Edit**.
 
